@@ -1888,8 +1888,22 @@ body.sidebar-extended .docs-sidebar { width: var(--sidebar-w-extended); }
               <div style="flex:1;"><div class="code-wrap"><pre class="code-block" data-json="{
   &quot;mpos_company_id&quot;: &quot;{{companyId}}&quot;,
   &quot;menus&quot;: [
-    { &quot;mpos_product_id&quot;: &quot;test-menu-001&quot;, &quot;name&quot;: &quot;Test Menu Item&quot;, &quot;mpos_category_id&quot;: &quot;12&quot;, &quot;list_price&quot;: 15000 },
-    { &quot;mpos_product_id&quot;: &quot;test-menu-002&quot;, &quot;name&quot;: &quot;Test Menu Item 2&quot;, &quot;mpos_category_id&quot;: &quot;12&quot;, &quot;list_price&quot;: 20000 }
+    { 
+      &quot;mpos_product_id&quot;: &quot;test-menu-001&quot;, 
+      &quot;name&quot;: &quot;Test Menu Item&quot;, 
+      &quot;mpos_category_id&quot;: &quot;12&quot;, 
+      &quot;list_price&quot;: 15000,
+      &quot;cost&quot; : 8000,
+      &quot;allow_to_branch&quot; : [&quot;branch001&quot;, &quot;001-01&quot;]
+    },
+    { 
+     &quot;mpos_product_id&quot;: &quot;test-menu-002&quot;, 
+     &quot;name&quot;: &quot;Test Menu Item 2&quot;, 
+     &quot;mpos_category_id&quot;: &quot;12&quot;, 
+     &quot;list_price&quot;: 20000,
+     &quot;cost&quot; : 8000,
+     &quot;allow_to_branch&quot; : [&quot;branch001&quot;, &quot;001-01&quot;]
+    }
   ]
 }"></pre><button class="copy-btn" onclick="copyCode(this)"><i class="bi bi-clipboard"></i> Copy</button></div></div>
             </div>
@@ -1956,7 +1970,14 @@ body.sidebar-extended .docs-sidebar { width: var(--sidebar-w-extended); }
               <div style="flex:1;"><div class="code-wrap"><pre class="code-block" data-json="{
   &quot;mpos_company_id&quot;: &quot;{{companyId}}&quot;,
   &quot;menus&quot;: [
-    { &quot;mpos_product_id&quot;: &quot;menu-001&quot;, &quot;name&quot;: &quot;Nasi Goreng Spesial&quot;, &quot;list_price&quot;: 28000, &quot;mpos_category_id&quot;: &quot;12&quot; }
+    {
+      &quot;mpos_product_id&quot;: &quot;menu-001&quot;,
+      &quot;name&quot;: &quot;Nasi Goreng Spesial&quot;,
+      &quot;list_price&quot;: 28000,
+      &quot;mpos_category_id&quot;: &quot;12&quot;,
+      &quot;cost&quot; : 8000,
+      &quot;allow_to_branch&quot; : [&quot;branch001&quot;, &quot;001-01&quot;]
+    }
   ]
 }"></pre><button class="copy-btn" onclick="copyCode(this)"><i class="bi bi-clipboard"></i> Copy</button></div></div>
             </div>
@@ -8043,9 +8064,9 @@ body.sidebar-extended .docs-sidebar { width: var(--sidebar-w-extended); }
     
 
     <div class="docs-footer">
-      Dibuat dengan <a href="#">Postboy</a> &mdash; <span>08 Dec 2026 02:00</span>
+      Dibuat dengan <a href="#">Postboy</a> &mdash; <span>09 Dec 2026 02:00</span>
       <span style="display:block;margin-top:.35rem;font-size:.68rem;">
-        <i class="bi bi-cloud-check" style="color:#22c55e;"></i> Last synced: <span>07 Des 2026  02:00</span>
+        <i class="bi bi-cloud-check" style="color:#22c55e;"></i> Last synced: <span>08 Des 2026  02:00</span>
       </span>
     </div>
   </main>
